@@ -23,7 +23,7 @@ Last full check: 2026-11-28 ~15:25 UTC: suite campaign RUNNING; only suite group
 | F | Retargeting audiences empty | suite 0, freebie 0 | Fill from traffic; at 100+ build paused group for 'turn on retargeting' | When 100+ |
 | G | Organic reach low but recovering | 58 -> 137 views/week (Oct peak 1,754) | 3 varied pins/day incl. suite + save-the-date | Judge ~Dec 6 |
 | H | Emails blocked | Gumroad needs ~$100 earned + payout | Then email save-the-date downloaders + abandoned cart | After first sales |
-| I | $1M goal undefined | - | Owner picks the definition | Owner |
+| I | $1M goal undefined | Options given 2026-11-28 (total sales by 2028 / sales in 1 year / profit / business value) | Owner: wait until $10k/month first, keep reminding | After $10k/month |
 
 Fixed today: billing failure (card changed), 18-24 removed, SU42 swapped for SU36, refund cover + bonus wording, free save the date + $5 code SAVETHEDATE5 + freebie audience, stray ACTIVE ads/groups inside paused campaigns paused (Signs sc1-4, 3 Kit groups; $0 spend, safety only).
 
