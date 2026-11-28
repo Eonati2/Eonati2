@@ -8,7 +8,7 @@ STANDING ORDER 2 (owner, 2026-11-24, verbatim): "always remind me problem to fix
 
 RETARGETING REMINDER (owner, 2026-11-24: "You are not reminding me again for retargeting. Always remind me for that."): EVERY report's to-do list must include a retargeting line (audience 2542623659761 status + size + next step).
 
-Last full check: 2026-11-27 ~15:30 UTC: SUITE ADS LIVE: campaign 626760377248 + SEARCH group + SU35, SU37, SU39, SU40, SU41, SU42 ACTIVE/APPROVED, $20/day cap. All other campaigns PAUSED; only the suite campaign spends (Signs sc1-4 ads and 3 Kit ad groups show ACTIVE but sit inside PAUSED campaigns, $0 spend; no pause needed). Since keyword fix: $20 spent, 2,688 impressions, 11 clicks (CTR 0.41%, CPC $1.82), 0 add-to-cart/checkout. GA suite34: 8 sessions, 0 engaged. Gumroad: 0 sales. Tag on all 7 pages. Retargeting audience INITIALIZING, size 0. Learning to ~Dec 3.
+Last full check: 2026-11-28 ~15:25 UTC: suite campaign RUNNING; only suite group + SU20/35/36/37/39/41 active, all APPROVED; ages 25-44. Totals Nov 26-28: $34.61, 6,578 impressions, 24 clicks, 0 add-to-cart, 0 Gumroad sales. Since ages 25-44 (07-15 UTC): 1,538 impr, 7 clicks (0.46%), $7.70 ($1.10/click). GA suite34 12 sessions, 3 engaged. Tag on all 8 pages; description image 200. Audiences suite 0, freebie 0. Organic 137/week vs 58. Free save the date: 1 view, 0 Gumroad downloads (GA shows 1 purchase event + suite purchase events = likely owner tests, Gumroad 0).
 
 
 ## OPEN NOW (clean list, 2026-11-28 ~07:45 UTC). Older rows below are history.
@@ -16,7 +16,7 @@ Last full check: 2026-11-27 ~15:30 UTC: SUITE ADS LIVE: campaign 626760377248 + 
 | # | Open problem | Data | Fix | When |
 |---|---|---|---|---|
 | A | 0 sales | $105 all-time ad spend, 101 clicks, 0 sales; suite $27.90, 18 clicks | Funnel in PLAN_10K.md; no budget rise before first sales | Ongoing |
-| B | Suite ad visitors leave fast | 69 paid sessions, 2 engaged, ~4s | Ages 18-24 removed 11-28 (cost $2.63/click vs $0.30-0.61); judge again at 30-40 visits | ~Dec 1-3 |
+| B | Suite ad visitors leave fast | suite34: 12 sessions, 3 engaged (SU39 2 x ~4 min); 25-44 clicks $1.10 avg, CTR 0.46% vs 0.32% before | Ages 18-24 removed 11-28 (cost $2.63/click vs $0.30-0.61); judge again at 30-40 visits | ~Dec 1-3 |
 | C | Only 1 of 29 keywords serves | 'wedding invitation suite' 4,224 impressions; others ~0 | Do not touch in learning; at Dec 3 review search terms, move proven phrases to BROAD/add style keywords (Canva phrases from autocomplete) with owner yes | Dec 3 |
 | D | SU40 weak ad | 0.20% at 993 impressions, $2.06/click, 0s visit | ✅ Swapped 11-28 for SU20 (owner 'swap SU40'). SU39 kept (0.13% CTR but 2 visits engaged ~4 min) | Done |
 | E | 0 reviews | 0 sales | Receipt asks for a rating; owner declined free review copies | After first buyers |
