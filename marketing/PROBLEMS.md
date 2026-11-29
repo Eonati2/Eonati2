@@ -8,7 +8,7 @@ STANDING ORDER 2 (owner, 2026-11-24, verbatim): "always remind me problem to fix
 
 RETARGETING REMINDER (owner, 2026-11-24: "You are not reminding me again for retargeting. Always remind me for that."): EVERY report's to-do list must include a retargeting line (audience 2542623659761 status + size + next step).
 
-Last full check: 2026-11-28 ~15:25 UTC: suite campaign RUNNING; only suite group + SU20/35/36/37/39/41 active, all APPROVED; ages 25-44. Totals Nov 26-28: $34.61, 6,578 impressions, 24 clicks, 0 add-to-cart, 0 Gumroad sales. Since ages 25-44 (07-15 UTC): 1,538 impr, 7 clicks (0.46%), $7.70 ($1.10/click). GA suite34 12 sessions, 3 engaged. Tag on all 8 pages; description image 200. Audiences suite 0, freebie 0. Organic 137/week vs 58. Free save the date: 1 view, 0 Gumroad downloads (GA purchase events on suite + save the date CONFIRMED by owner 2026-11-29 as their own tests; Gumroad 0 real sales).
+Last full check: 2026-11-29 ~15:30 UTC: suite campaign RUNNING; only suite group + SU20/35/36/37/39/41 active, all APPROVED; ages 25-44. Totals Nov 26-29: $51.46, 11,489 impressions, 42 clicks (0.37%), 0 add-to-cart, 0 Gumroad sales. Since 06:41 baseline: +$6.91, +2,128 impr, +7 clicks (0.33%, ~$0.99/click). GA suite34 25 sessions, 6 engaged (SU36 8/3 ~98s, SU39 5/2 ~98s, SU35 7/1 ~4s, SU41 3/0). Gumroad suite 32 views. Stop rule 42/60 clicks. Tag on all 8 pages; description image 200; prices/codes/7 covers/FAQ/4 files OK. Audiences suite 0, freebie 0 (INITIALIZING). Organic 140/week vs 58. Free save the date: 1 view, 0 downloads.
 
 
 ## OPEN NOW (clean list, 2026-11-28 ~07:45 UTC). Older rows below are history.
