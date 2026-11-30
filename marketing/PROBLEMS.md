@@ -16,7 +16,7 @@ Last full check: 2026-11-29 ~15:30 UTC: suite campaign RUNNING; only suite group
 | # | Open problem | Data | Fix | When |
 |---|---|---|---|---|
 | A | 0 sales | $105 all-time ad spend, 101 clicks, 0 sales; suite $27.90, 18 clicks | Funnel in PLAN_10K.md; no budget rise before first sales | Ongoing |
-| B | Suite ad visitors leave fast | suite34: 12 sessions, 3 engaged (SU39 2 x ~4 min); 25-44 clicks $1.10 avg, CTR 0.46% vs 0.32% before | Ages 18-24 removed 11-28 (cost $2.63/click vs $0.30-0.61); judge again at 30-40 visits | ~Dec 1-3 |
+| B | Suite ad visitors leave fast | REAL (Cyprus excluded) 28 sessions, 4 engaged (SU36 3); 0 real add-to-cart ever | First screen changed 11-30 (new title + printable cover; owner to move cover to #1). Judge at ~150 views (~Dec 11). Step 0: owner phone load test | Dec 11 |
 | C | Only 1 of 29 keywords serves | 'wedding invitation suite' 4,224 impressions; others ~0 | Do not touch in learning; at Dec 3 review search terms, move proven phrases to BROAD/add style keywords (Canva phrases from autocomplete) with owner yes | Dec 3 |
 | D | SU40 weak ad | 0.20% at 993 impressions, $2.06/click, 0s visit | ✅ Swapped 11-28 for SU20 (owner 'swap SU40'). SU39 kept (0.13% CTR but 2 visits engaged ~4 min) | Done |
 | E | 0 reviews | 0 sales | Receipt asks for a rating; owner declined free review copies | After first buyers |
