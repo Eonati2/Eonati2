@@ -24,7 +24,8 @@ Note: Shopify itself says universal benchmarks are directional only.
 
 ## 4. Competition (Etsy editable Canva suites)
 - Prices seen: ~$5-$33 per suite; frequent "sale" pricing (e.g. $25.99 -> $19.49); big shops have thousands of reviews and "demo before you buy".
-- Us: $34, 0 reviews, Gumroad (less familiar than Etsy). Our edge: 16 pieces x 2 styles + 12 signs + bonuses. Price is at the TOP of the range — owner decision only; revisit only with data (after the page test).
+- CORRECTION 2026-11-30: $5-33 is for single suites. Real BUNDLE (suite + signs) prices paid on Etsy are ~$22-55 (etsy_competitors_2026-11-25.md), so $34 is MID-range, not the top. Price is not the main problem; trust (0 reviews) is.
+- Pinterest US monthly searches (keyword metrics API, 2026-11-30): wedding welcome sign 4-5M, wedding invitation ideas 2-3M, diy wedding invitations 1-2M, rustic 1-2M, boho 500K-1M, elegant 500K-1M, seating chart wedding 500K-1M, floral / printable / template(s) / set / suite / minimalist 100K-500K, bundle 10K-100K.
 
 ## 5. The $10k math with real numbers
 - $10,000/month ÷ ~$30 net per sale ≈ 340 sales/month (≈11/day).
