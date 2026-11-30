@@ -275,3 +275,4 @@ Every "full report" / "ads report" / "status" / daily check = the DEEP CHECK bel
 4. Tags: Pinterest tag 2613086207584 on all 8 product pages.
 5. Organic pins 7-day vs previous week, queue left. Retargeting audiences status/size.
 6. Verdict per item: FIX (with owner yes), WAIT (threshold not reached, say which) or OPTIMIZE (proposal), in the Good news / Bad news / numbers / 🧭 / problems / to-do format.
+7b. (owner, 2026-11-30): every verdict must be backed by DATA + RESEARCH + MARKET + METRICS: read marketing/KNOWLEDGE.md, compare each key metric to its benchmark range (say the source), say what the market/season means, and refresh the research (web search) when a decision depends on a number that is older than a month. "Without knowledge, you can't do anything."
