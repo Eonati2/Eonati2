@@ -1,0 +1,33 @@
+{
+ "saved": "2026-12-01 before Dec-3 plan (owner 'apply the Dec 3 plan now')",
+ "ad_group_id": "2680093142504",
+ "targeting_spec": {
+  "LOCATION": [
+   "US",
+   "CA",
+   "AU",
+   "GB"
+  ],
+  "LOCALE": [
+   "en"
+  ],
+  "GENDER": [
+   "female",
+   "unknown"
+  ],
+  "APPTYPE": [
+   "web",
+   "web_mobile",
+   "iphone",
+   "ipad",
+   "android_mobile",
+   "android_tablet"
+  ],
+  "AGE_BUCKET": [
+   "25-34",
+   "35-44"
+  ]
+ },
+ "keywords_count": 50,
+ "note": "Full keyword list as of 2026-11-30 is in the ads-safety log / PROBLEMS investigation; 8 BROAD + 21 PHRASE + 21 negatives."
+}
