@@ -1,0 +1,1 @@
+Backups of upsell paragraphs before 2026-12-01 truth fix. Old text: lnjotg/dpesmn said 'Complete Wedding Invitation Suite (4) includes these 12 signs / includes this guest guide and the 12 signs'; all upsells named it 'Complete Wedding Invitation Suite'. Full old descriptions are recoverable from Gumroad API responses logged in session 2026-12-01.
